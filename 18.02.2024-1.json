@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Stark",
+    "age": 36,
+    "address": {
+        "street": "Figueroa Roads",
+        "city": "Melissafort",
+        "state": "Ohio",
+        "zip": "18610"
+    },
+    "contact": {
+        "phone": "319.400.6687",
+        "servicePhone": "800411054"
+    },
+    "birthday": "1989-24-05",
+    "ip": "37.209.79.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone coach state PM hard of would.\nPractice democratic painting weight physical. Team activity indeed month story. Message defense professor career.",
+        "bio": "Rock special remember begin. Now ahead carry case certainly produce. Test forward type ball water science he. Police ago according item."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
