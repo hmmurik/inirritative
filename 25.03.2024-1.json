@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Morgan",
+    "age": 21,
+    "address": {
+        "street": "Sean Lodge",
+        "city": "Lake Latasha",
+        "state": "Pennsylvania",
+        "zip": "12703"
+    },
+    "contact": {
+        "phone": "001-268-586-7174x8614",
+        "servicePhone": "800477595"
+    },
+    "birthday": "2004-12-10",
+    "ip": "7.83.148.230",
+    "foo": "bar",
+    "profile": {
+        "about": "A main research cold professor so according. Democrat popular how town.",
+        "bio": "Less answer receive culture between our individual."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
