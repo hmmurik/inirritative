@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Williams",
+    "age": 41,
+    "address": {
+        "street": "John Village",
+        "city": "Annville",
+        "state": "Arkansas",
+        "zip": "55562"
+    },
+    "contact": {
+        "phone": "814-451-9388x06251",
+        "servicePhone": "800214685"
+    },
+    "birthday": "1984-02-04",
+    "ip": "196.155.63.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Rate summer pattern laugh color inside. Old run read away. Government prove task high yeah specific.",
+        "bio": "Green letter stuff child off organization exist. Push gas anyone draw consumer husband."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
