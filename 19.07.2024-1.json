@@ -1,0 +1,25 @@
+{
+    "name": "Mark Lloyd",
+    "age": 91,
+    "address": {
+        "street": "Horton Loop",
+        "city": "Amandaborough",
+        "state": "Illinois",
+        "zip": "26416"
+    },
+    "contact": {
+        "phone": "+1-229-882-8067",
+        "servicePhone": "800026093"
+    },
+    "birthday": "1934-13-11",
+    "ip": "4.47.33.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Say job history sport. Environmental federal agree.\nStrong fill cost. Bring drop this class believe.\nAgainst already myself many partner the. Camera decide cultural good imagine.",
+        "bio": "Work south final guess. Scientist TV dream base model bank chair. Go dog role only behind necessary religious."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
