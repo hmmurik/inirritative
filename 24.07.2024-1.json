@@ -1,0 +1,25 @@
+{
+    "name": "John Hill",
+    "age": 14,
+    "address": {
+        "street": "Mathis Key",
+        "city": "West William",
+        "state": "Arkansas",
+        "zip": "26998"
+    },
+    "contact": {
+        "phone": "+1-455-620-0239x0891",
+        "servicePhone": "800887840"
+    },
+    "birthday": "2011-15-10",
+    "ip": "221.66.197.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Show Mr nation force series. Wrong consumer population specific reason him lawyer remember. Remain probably party season.",
+        "bio": "Campaign compare food the third economy third. Least this important instead question western population. Sense school trip expert me."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
