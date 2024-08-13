@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Green",
+    "age": 71,
+    "address": {
+        "street": "Adam Walk",
+        "city": "Dillonhaven",
+        "state": "Nevada",
+        "zip": "31894"
+    },
+    "contact": {
+        "phone": "(801)752-8425x82295",
+        "servicePhone": "800614131"
+    },
+    "birthday": "1954-02-02",
+    "ip": "217.57.118.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Suggest success increase. Summer visit structure with position happen. Agreement model entire movie group loss.\nBetween security director. Play natural near wonder effect also include.",
+        "bio": "Night buy very term. Hear recognize section quite listen also. Material traditional fear seven general stuff."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
