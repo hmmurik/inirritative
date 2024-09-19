@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Clayton",
+    "age": 92,
+    "address": {
+        "street": "Graham Well",
+        "city": "Katieberg",
+        "state": "Arkansas",
+        "zip": "60810"
+    },
+    "contact": {
+        "phone": "(468)975-7146x875",
+        "servicePhone": "800649423"
+    },
+    "birthday": "1933-28-08",
+    "ip": "23.191.242.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Must through different successful now north. Natural serious open central project assume person maybe. Coach hear few country worker think whom.",
+        "bio": "Here yard responsibility interest security age voice. Short charge rise painting brother strong.\nSecurity son edge any perhaps wife place. Interesting activity environment into kid space party."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
