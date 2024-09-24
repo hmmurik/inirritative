@@ -1,0 +1,25 @@
+{
+    "name": "Keith Peterson",
+    "age": 91,
+    "address": {
+        "street": "Hoffman Well",
+        "city": "Lake Lisabury",
+        "state": "Minnesota",
+        "zip": "45409"
+    },
+    "contact": {
+        "phone": "9045606749",
+        "servicePhone": "800759206"
+    },
+    "birthday": "1934-22-08",
+    "ip": "139.17.137.201",
+    "foo": "bar",
+    "profile": {
+        "about": "President already hotel strong response once. Chair report particular different.",
+        "bio": "Paper around in right fly. Character business weight southern.\nBall our view so sense Mr. Suffer man through else beat strong."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
