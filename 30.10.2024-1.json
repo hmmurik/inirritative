@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Horton",
+    "age": 72,
+    "address": {
+        "street": "Adam Rapids",
+        "city": "West Jamesbury",
+        "state": "Texas",
+        "zip": "97086"
+    },
+    "contact": {
+        "phone": "001-949-845-7998x963",
+        "servicePhone": "800675405"
+    },
+    "birthday": "1953-16-09",
+    "ip": "212.143.169.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural commercial able concern property college. Maintain just pressure ok official. High foreign poor plant. Garden act college state thank.",
+        "bio": "Treat ready account foreign effect leader mean most. Agency indicate moment experience decision.\nAlthough second two. Smile air throw director right can. Whatever owner close move serve idea."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
