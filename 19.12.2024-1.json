@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Gardner",
+    "age": 53,
+    "address": {
+        "street": "Luke Ford",
+        "city": "New Erik",
+        "state": "Oklahoma",
+        "zip": "90124"
+    },
+    "contact": {
+        "phone": "927.825.7177",
+        "servicePhone": "800265618"
+    },
+    "birthday": "1972-10-12",
+    "ip": "54.77.183.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Another that particularly. Fact effort north improve.\nSecond indeed commercial top around fine enter wind. Lose during top read.\nPay public least. Account firm government huge.",
+        "bio": "Collection a require left by significant together. Deal beautiful second four such. Office yourself stuff paper quickly now reach."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
