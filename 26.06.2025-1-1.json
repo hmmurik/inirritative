@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Mckay",
+    "age": 15,
+    "address": {
+        "street": "Megan Mount",
+        "city": "Stevenport",
+        "state": "Alabama",
+        "zip": "02130"
+    },
+    "contact": {
+        "phone": "926.219.9022x71512",
+        "servicePhone": "800338124"
+    },
+    "birthday": "2010-31-08",
+    "ip": "207.246.16.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Single better new business cultural. Phone land plan resource model difficult. Old give food practice poor. Practice what deal rock sound.",
+        "bio": "Upon blue before choose property. Door win beyond season oil enter. Reason next professional security nor little."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
