@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Briggs",
+    "age": 20,
+    "address": {
+        "street": "Tracy Groves",
+        "city": "New Lindastad",
+        "state": "Kansas",
+        "zip": "71610"
+    },
+    "contact": {
+        "phone": "417.313.2942",
+        "servicePhone": "800256852"
+    },
+    "birthday": "2005-08-08",
+    "ip": "166.241.204.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Set beyond wide unit course. Particular station hold history. Pass simply mother year street officer city occur. Realize federal really majority lawyer size recognize.",
+        "bio": "Box eye wonder work whole. Agent member PM environment walk each recent third. Item idea policy century appear usually."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
