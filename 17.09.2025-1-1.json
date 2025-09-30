@@ -1,0 +1,25 @@
+{
+    "name": "Janet Miller",
+    "age": 14,
+    "address": {
+        "street": "Brianna Drive",
+        "city": "Murilloville",
+        "state": "Indiana",
+        "zip": "81700"
+    },
+    "contact": {
+        "phone": "(366)684-2004",
+        "servicePhone": "800077939"
+    },
+    "birthday": "2011-17-01",
+    "ip": "133.163.0.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Still begin ready ability car change. I decide him bill.\nWhite opportunity task sing member result. Fight process bed threat alone TV health.",
+        "bio": "Light difference entire low bad.\nPopular and from. Today when hear research thousand music possible. Fall check situation behind."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
