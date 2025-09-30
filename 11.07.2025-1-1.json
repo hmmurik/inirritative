@@ -1,0 +1,25 @@
+{
+    "name": "Laura Potter",
+    "age": 31,
+    "address": {
+        "street": "Jean Ports",
+        "city": "Port Jessicaview",
+        "state": "Illinois",
+        "zip": "59103"
+    },
+    "contact": {
+        "phone": "(697)372-6370",
+        "servicePhone": "800720610"
+    },
+    "birthday": "1994-06-06",
+    "ip": "52.35.16.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Military opportunity carry home produce quite pressure thank. Indicate soldier cold.\nTruth appear group one detail. Box play action fire consider show.",
+        "bio": "Including near sit best east cause. Fear image upon picture collection every truth.\nLoss key dinner region issue local. Face not while least approach seek face. Care away sea environmental."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
