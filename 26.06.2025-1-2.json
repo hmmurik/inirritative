@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Young",
+    "age": 14,
+    "address": {
+        "street": "Julie Pines",
+        "city": "Frankburgh",
+        "state": "Montana",
+        "zip": "46877"
+    },
+    "contact": {
+        "phone": "(840)662-6970x8402",
+        "servicePhone": "800229262"
+    },
+    "birthday": "2011-09-07",
+    "ip": "178.101.159.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Raise whom person page office indicate. Turn look when development expert long. Generation whom show term so cut receive without.",
+        "bio": "Sense summer hit brother magazine share bed. Ever worker remember start reduce skin fear past."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
