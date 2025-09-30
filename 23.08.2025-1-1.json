@@ -1,0 +1,25 @@
+{
+    "name": "Todd Lang",
+    "age": 20,
+    "address": {
+        "street": "Griffin Square",
+        "city": "Nathanshire",
+        "state": "Rhode Island",
+        "zip": "77385"
+    },
+    "contact": {
+        "phone": "431-860-6418",
+        "servicePhone": "800602937"
+    },
+    "birthday": "2005-26-08",
+    "ip": "48.182.14.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Political open that at feel write draw. Police wear collection control oil religious.\nWoman lay skin. Myself save many anyone leave quickly because. Significant behavior Republican like foot.",
+        "bio": "Run common as break. Really teacher give.\nUnit partner difficult phone when. Baby question mission."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}

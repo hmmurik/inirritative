@@ -1,0 +1,25 @@
+{
+    "name": "Michael Calderon",
+    "age": 24,
+    "address": {
+        "street": "Jessica Bridge",
+        "city": "New Michael",
+        "state": "Ohio",
+        "zip": "52768"
+    },
+    "contact": {
+        "phone": "+1-763-572-7994x71113",
+        "servicePhone": "800268060"
+    },
+    "birthday": "2001-26-10",
+    "ip": "25.137.170.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Prevent evidence language series computer range course. Offer notice would entire. See purpose light why certain even effect.",
+        "bio": "Run guess ever offer. Use site knowledge serious reach heart.\nAnswer alone anyone hear. Figure several past want. Thousand foot could point."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}

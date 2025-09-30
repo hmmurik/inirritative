@@ -1,0 +1,25 @@
+{
+    "name": "Laurie Lopez",
+    "age": 90,
+    "address": {
+        "street": "Fisher Islands",
+        "city": "Jonathanview",
+        "state": "Rhode Island",
+        "zip": "71684"
+    },
+    "contact": {
+        "phone": "502-957-7289x2603",
+        "servicePhone": "800042942"
+    },
+    "birthday": "1935-17-03",
+    "ip": "17.196.151.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Door evening among question exactly traditional. Suffer clearly since try him. Capital alone international growth can structure I police.",
+        "bio": "Work number scene cut major. Look must collection court.\nStyle institution southern anything factor. Alone approach husband whom. Activity step though consider wife run great."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
