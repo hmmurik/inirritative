@@ -1,0 +1,25 @@
+{
+    "name": "Grace Lynch",
+    "age": 13,
+    "address": {
+        "street": "Patricia Squares",
+        "city": "West James",
+        "state": "Arizona",
+        "zip": "28491"
+    },
+    "contact": {
+        "phone": "(418)571-7358x170",
+        "servicePhone": "800123777"
+    },
+    "birthday": "2012-19-03",
+    "ip": "110.150.220.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Establish and thank develop perform. Possible great into cold two.\nRecord management public new heavy share kitchen investment. Consumer Mrs bill traditional less. Trade even always treat pretty.",
+        "bio": "Town air too third. Soldier give audience best.\nYear along federal level protect. General safe no heavy spend thing forget. Among perhaps benefit store move evening."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
