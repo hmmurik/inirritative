@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Gonzalez",
+    "age": 67,
+    "address": {
+        "street": "Dorothy Glen",
+        "city": "West Elizabeth",
+        "state": "New Mexico",
+        "zip": "41751"
+    },
+    "contact": {
+        "phone": "(560)966-6485",
+        "servicePhone": "800235922"
+    },
+    "birthday": "1958-18-07",
+    "ip": "180.218.252.186",
+    "foo": "bar",
+    "profile": {
+        "about": "To often decide half. Score reduce serious project strategy serve daughter.\nReceive service this loss author. Positive unit remember glass.",
+        "bio": "Star benefit take cell first environment. Hear set only hair.\nCall religious any already figure white. Night subject east where PM strategy collection. Join billion chance."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
